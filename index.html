@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Radhika — Portfolio</title>
+  <meta name="description" content="Radhika — BCA student, Web Developer hopeful. Portfolio.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="loader" class="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a href="index.html" class="logo">Radhika</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open navigation"><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="internship.html">Internship</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme"><i class="fa-regular fa-moon"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-left">
+        <h1 class="title">Hi, I'm <span class="hl">Radhika</span></h1>
+        <p class="subtitle typing" data-text="Bachelor of Computer Applications (BCA) — Student at Rayat Bahra Professional University, Hoshiarpur (RBPU)"></p>
+        <ul class="hero-info">
+          <li>Batch: <strong>2025-2026</strong></li>
+          <li>Current Semester: <strong>2nd Semester</strong></li>
+          <li>Roll No: <strong>2510008</strong></li>
+          <li>Age: <strong>18</strong></li>
+          <li>Gender: <strong>Female</strong></li>
+        </ul>
+        <div class="cta">
+          <a class="btn primary" href="skills.html">View Portfolio</a>
+          <a class="btn outline" href="contact.html">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="profile-card glass">
+          <div class="floating-bg"></div>
+          <img src="images/profile.jpg" alt="Radhika profile" class="profile-img">
+          <div class="profile-meta">
+            <h3>Radhika</h3>
+            <p>BCA Student — RBPU</p>
+            <div class="socials">
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#"><i class="fa-brands fa-github"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="floating-shapes">
+        <span class="shape s1"></span>
+        <span class="shape s2"></span>
+        <span class="shape s3"></span>
+      </div>
+    </section>
+
+    <section class="about container reveal">
+      <h2>About Me</h2>
+      <p>"I am Radhika, a Bachelor of Computer Applications student at Rayat Bahra Professional University. I am passionate about Web Development and continuously improving my technical and professional skills."</p>
+    </section>
+
+    <section class="stats container reveal">
+      <h2>Quick Stats</h2>
+      <div class="stats-grid">
+        <div class="stat card">
+          <h3><span class="counter" data-target="2">0</span></h3>
+          <p>Semester</p>
+        </div>
+        <div class="stat card">
+          <h3><span class="counter" data-target="45">0</span></h3>
+          <p>Internship Days</p>
+        </div>
+        <div class="stat card">
+          <h3><span class="counter" data-target="2026">0</span></h3>
+          <p>Batch</p>
+        </div>
+        <div class="stat card">
+          <h3><span class="counter" data-target="18">0</span></h3>
+          <p>Age</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects container reveal">
+      <h2>Featured Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>Personal Portfolio</h3>
+            <p>Responsive portfolio with animations and dark mode.</p>
+            <a class="btn small" href="skills.html">View</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>WebApp Demo</h3>
+            <p>Single page app prototype and UI design experiments.</p>
+            <a class="btn small" href="#">View</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>© 2025 Radhika Portfolio</strong>
+        <p>Rayat Bahra Professional University (RBPU)</p>
+      </div>
+      <div>
+        <strong>Quick Links</strong>
+        <ul class="quick-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="skills.html">Skills</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <p>Email: <a href="mailto:radhikawalia22122008@gmail.com">radhikawalia22122008@gmail.com</a></p>
+        <p>Phone: 9501863208</p>
+      </div>
+    </div>
+    <button id="back-to-top" class="back-top" title="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Skills — Radhika</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a href="index.html" class="logo">Radhika</a>
+      <button id="nav-toggle-skills" class="nav-toggle" aria-label="Open navigation"><span></span></button>
+      <ul class="nav-links" id="nav-links-skills">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="internship.html">Internship</a></li>
+        <li><a href="skills.html" class="active">Skills</a></li>
+        <li><a href="personal.html">Personal</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle-skills" class="icon-btn" aria-label="Toggle theme"><i class="fa-regular fa-moon"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-head reveal">
+      <h1>Skills</h1>
+      <p>Technical & Soft Skills</p>
+    </section>
+
+    <section class="skills-filter reveal">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="technical">Technical</button>
+        <button class="filter-btn" data-filter="soft">Soft</button>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card card" data-type="technical">
+          <h3>HTML5</h3>
+          <div class="circle" data-value="95"></div>
+        </div>
+        <div class="skill-card card" data-type="technical">
+          <h3>CSS3</h3>
+          <div class="circle" data-value="90"></div>
+        </div>
+        <div class="skill-card card" data-type="technical">
+          <h3>JavaScript</h3>
+          <div class="circle" data-value="80"></div>
+        </div>
+        <div class="skill-card card" data-type="technical">
+          <h3>Responsive Design</h3>
+          <div class="circle" data-value="85"></div>
+        </div>
+        <div class="skill-card card" data-type="soft">
+          <h3>Communication</h3>
+          <div class="circle" data-value="88"></div>
+        </div>
+        <div class="skill-card card" data-type="soft">
+          <h3>Teamwork</h3>
+          <div class="circle" data-value="90"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>© 2025 Radhika Portfolio</strong>
+      </div>
+    </div>
+    <button id="back-to-top-skills" class="back-top" title="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
